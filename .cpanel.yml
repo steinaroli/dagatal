@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home4/gudwrk/steinaroli.com/dagatal/
+    - /bin/cp index.html $DEPLOYPATH
